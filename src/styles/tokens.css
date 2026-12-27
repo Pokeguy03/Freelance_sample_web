@@ -1,0 +1,61 @@
+:root {
+  /* Palette — Luxury Traditional Indian Aesthetic */
+  --ivory: #fbf8f1;
+  --cream: #f4ece0;
+  --cream-deep: #eadcc8;
+  --sand: #e2d1b8;
+  --surface: #ffffff;
+
+  --maroon: #5e1923;
+  --maroon-deep: #3d0f16;
+  --maroon-soft: #7a2632;
+  --maroon-tint: #f8eff0;
+
+  --saffron: #b8621b;
+  --saffron-soft: #c97a32;
+  --saffron-tint: #fbf1e6;
+
+  --gold: #a98137;
+  --gold-light: #c9a65d;
+  --gold-bright: #dfc17b;
+  --gold-border: rgba(169, 129, 55, 0.28);
+
+  --ink: #241b17;
+  --ink-secondary: #53463f;
+  --ink-muted: #7a6b62;
+  --border: #e4d8c8;
+  --border-light: #efe6d9;
+
+  --success: #2a6345;
+  --success-bg: #ebf4ee;
+  --warning: #9a5b13;
+  --warning-bg: #fdf4e7;
+  --danger: #9e2a2b;
+  --danger-bg: #faeaea;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(36, 27, 23, 0.04);
+  --shadow-sm: 0 4px 14px rgba(36, 27, 23, 0.06);
+  --shadow-md: 0 12px 32px rgba(36, 27, 23, 0.09);
+  --shadow-lg: 0 24px 60px rgba(36, 27, 23, 0.14);
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 240ms var(--ease);
+
+  /* Layout */
+  --container: 1280px;
+  --nav-height: 78px;
+}

@@ -1,0 +1,58 @@
+export const SEED_CATEGORIES = [
+  {
+    id: 'pooja-essentials',
+    name: 'Pooja Essentials',
+    tagline: 'Daily ritual staples curated for home altars',
+    image: '/images/cat-pooja-essentials.jpg',
+    featured: true,
+  },
+  {
+    id: 'brass-metal-items',
+    name: 'Brass & Metal Items',
+    tagline: 'Heirloom kalash, bells, and aarti vessels',
+    image: '/images/cat-brass-metal.jpg',
+    featured: true,
+  },
+  {
+    id: 'lamps-diyas',
+    name: 'Lamps & Diyas',
+    tagline: 'Traditional peacock vilakku and oil lamps',
+    image: '/images/cat-lamps-diyas.jpg',
+    featured: true,
+  },
+  {
+    id: 'kumkum-turmeric',
+    name: 'Kumkum & Turmeric',
+    tagline: 'Vibrant vermilion, haldi, and ritual powders',
+    image: '/images/cat-kumkum-turmeric.jpg',
+    featured: true,
+  },
+  {
+    id: 'incense-camphor',
+    name: 'Incense & Camphor',
+    tagline: 'Sandalwood dhoop, agarbatti, and bhimseni camphor',
+    image: '/images/cat-incense-camphor.jpg',
+    featured: true,
+  },
+  {
+    id: 'pooja-kits',
+    name: 'Pooja Kits',
+    tagline: 'Ready festive hampers and gifting boxes',
+    image: '/images/cat-pooja-kits.jpg',
+    featured: true,
+  },
+  {
+    id: 'festival-specials',
+    name: 'Festival Specials',
+    tagline: 'Sacred idols, urlis, and celebration decor',
+    image: '/images/cat-festival-specials.jpg',
+    featured: true,
+  },
+  {
+    id: 'spiritual-accessories',
+    name: 'Spiritual Accessories',
+    tagline: 'Keepsake boxes, sacred threads, and temple decor',
+    image: '/images/cat-spiritual-accessories.jpg',
+    featured: true,
+  },
+];
